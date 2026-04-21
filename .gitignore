@@ -1,0 +1,30 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore temp files
+*.tmp
+*.temp
+
+# Ignore documents (your unnecessary files)
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.txt
+
+# Ignore generated reports
+*Report*
+*Final*
+*Edited*
+
+# Ignore node / vendor (if any later)
+node_modules/
+vendor/
+
+# Ignore IDE files
+.vscode/
+.idea/
